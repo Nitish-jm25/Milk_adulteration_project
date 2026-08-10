@@ -27,5 +27,5 @@ if st.button("Check Milk"):
     if prediction == 0:
         st.success("✅ Milk is Pure")
     else:
-        st.error("⚠ Milk is Adulterated")
+        st.error("omala")
 
